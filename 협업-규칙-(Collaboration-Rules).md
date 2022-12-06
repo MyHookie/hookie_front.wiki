@@ -4,16 +4,16 @@
 ex) `#7 - Feat: 로그인 기능 구현`
 - 키워드의 종류는 다음과 같다.
   - Chore: 빌드 테스트 업데이트, 라이브러리 추가 등 패키지 매니저 설정
-  - Feature: 새로운 기능을 추가
+  - Feat: 새로운 기능을 추가
   - Design: HTML, CSS 등 UI 디자인 변경
-  - Perf => 성능 개선
-  - Refactor => 프로덕션 코드 리팩토링
-  - Fix => 버그(코드 오류 수정)
-  - Docs => 문서 작성 및 수정
-  - Remove => 파일만 삭제
-  - Rename => 파일 및 폴더명 수정
-  - Dir => 파일 및 폴더 구조 변경 시(추가, 삭제)
-  - Style => 코드 포맷 변경, 코드 수정이 없는 경우
+  - Perf: 성능 개선
+  - Refactor: 프로덕션 코드 리팩토링
+  - Fix: 버그(코드 오류 수정)
+  - Docs: 문서 작성 및 수정
+  - Remove: 파일만 삭제
+  - Rename: 파일 및 폴더명 수정
+  - Dir: 파일 및 폴더 구조 변경 시(추가, 삭제)
+  - Style: 코드 포맷 변경, 코드 수정이 없는 경우
 
 ## Branch 컨벤션
 - Git Flow에서 `main`, `develop`, `feature` 브랜치만 활용한다.
