@@ -27,3 +27,53 @@ ex) `#7 - Feat: 로그인 기능 구현`
 - 모든 개발을 시작할 때에는 Issues를 발행하여 팀원들과 공유한다.
 - Pull Request 모든 팀원의 comment를 받고 merge한다.
 - 본인의 Pull Request는 본인이 merge한다. 
+
+<br>
+
+## ESLint
+### ESLint 적용한 이유
+- 협업을 할 때 저마다의 코딩 스타일이 있어 여러 사람이 함께 코딩을 하면 차이가 발생하는데, ESLint는 문법 에러가 있으면 표시하여 점검해주고 하나의 코딩 스타일을 적용하여 설정하면 서로 다른 코딩 스타일을 통일 시킬 수 있다.
+- 다양한 플러그인을 사용할 수 있어 새로운 규칙을 추가할 수 있고, 다른 회사나 사용자의 설정을 도입할 수 있다.
+### Airbnb 스타일 가이드를 적용한 이유
+- 매주 290만회 이상 다운로드 <a href='https://www.npmjs.com/package/eslint-config-airbnb'>(참고)</a>
+- Airbnb 팀은 공백 사용, 명명 규칙, 적절한 캐싱 등에 대한 규칙을 규정하는 사내 코드 스타일 가이드를 개발하여 세세한 규칙을 통해 가독성과 관리 용이성을 우선하여 높은 수준의 코드를 작성할 수 있다.
+  - <a href='https://airbnb.io/javascript/'>JavaScript Style Guide</a>
+  - <a href='https://airbnb.io/javascript/react/'>React/JSX Style Guide</a>
+  - <a href='https://airbnb.io/javascript/css-in-javascript/'>CSS-in-JavaScript Style Guide</a>
+
+```
+rules: {
+    'react/destructuring-assignment': [0, 'always'],
+    'react/prop-types': 'off',
+    'react/jsx-no-useless-fragment': [2, { allowExpressions: true }],
+    'import/no-cycle': 'off',
+    'no-console': 'off',
+    'no-unused-vars': 'off',
+    'no-useless-concat': 'off',
+    'react/no-unknown-property': 'off',
+    'react/jsx-props-no-spreading': 'off',
+  }
+```
+
+## Prettier
+```
+{
+  "arrowParens": "always",
+  "bracketSameLine": false,
+  "bracketSpacing": true,
+  "embeddedLanguageFormatting": "auto",
+  "htmlWhitespaceSensitivity": "css",
+  "insertPragma": false,
+  "jsxSingleQuote": false,
+  "printWidth": 80,
+  "proseWrap": "preserve",
+  "quoteProps": "as-needed",
+  "requirePragma": false,
+  "semi": true,
+  "singleQuote": true,
+  "tabWidth": 2,
+  "trailingComma": "es5",
+  "useTabs": false,
+  "vueIndentScriptAndStyle": false
+}
+```
