@@ -14,6 +14,7 @@ ex) `Feat: 로그인 기능 구현 (#7)`
   - Rename: 파일 및 폴더명 수정
   - Dir: 파일 및 폴더 구조 변경 시(추가, 삭제)
   - Style: 코드 포맷 변경, 코드 수정이 없는 경우
+  - Wip: 완료되지 않은 중간에 커밋이 필요한 경우
 
 ## Branch 컨벤션
 - Git Flow에서 `main`, `develop`, `feature` 브랜치만 활용한다.
